@@ -2,7 +2,7 @@
 
 # Younes Wardi
 
-**Fullstack JavaScript Student · YouCode Safi, Morocco**
+**Fullstack JavaScript Student**
 
 I build small, complete web apps with HTML, CSS and JavaScript — and I'm open to a junior fullstack JavaScript role or internship.
 
@@ -10,12 +10,11 @@ I build small, complete web apps with HTML, CSS and JavaScript — and I'm open 
 
 ## About me
 
-I study web development at **YouCode Safi, Morocco**, and I learn best by building real projects: a plant nursery inventory, a GitHub profile explorer, a football club manager and more. I care about clean layouts, clear code and apps that work on desktop and mobile.
+I study web development and I learn best by building real projects: a plant nursery inventory, a GitHub profile explorer, a football club manager and more. I care about clean layouts, clear code and apps that work on desktop and mobile.
 
 - Currently learning **full-stack web development** — front-end and back-end, finishing in the next 1–2 months
 - Next (second year): **AI development**
 - Open to a **junior fullstack JavaScript role or internship**
-- Based in **Safi, Morocco**
 
 ## Technologies That I Know 🧑🏼‍💻
 
