@@ -32,14 +32,6 @@ I study web development and I learn best by building real projects: a plant nurs
 
 <p align="center"><sub>Front-end &amp; back-end — on track to finish in the next 1–2 months</sub></p>
 
-### Quick Wins — 1 Week ⚡
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=jquery,alpinejs,htmx&theme=dark&perline=3" alt="jQuery, Alpine.js, HTMX" />
-</p>
-
-<p align="center"><sub>Plus REST APIs · JWT · Composer · Swagger · Apache · phpMyAdmin</sub></p>
-
 ### Later — AI Development (Second Year) 🤖
 
 <p align="center">
