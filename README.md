@@ -28,7 +28,7 @@ I study web development at **YouCode Safi, Morocco**, and I learn best by buildi
 ### Web Full Stack — Learning Now 🚀
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,react,nextjs,vite,webpack,redux,express,nestjs,mysql,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,docker,nginx,linux,bash,gitlab,pnpm,yarn,jest,vitest,cypress,netlify,aws&theme=dark&perline=8" alt="TypeScript, Bootstrap, Sass, React, Next.js, Vite, Webpack, Redux, Express, NestJS, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Docker, Nginx, Linux, Bash, GitLab, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS" />
+  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,react,nextjs,vite,webpack,redux,express,nestjs,php,laravel,mysql,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,docker,nginx,linux,bash,gitlab,pnpm,yarn,jest,vitest,cypress,netlify,aws&theme=dark&perline=12" alt="TypeScript, Bootstrap, Sass, React, Next.js, Vite, Webpack, Redux, Express, NestJS, PHP, Laravel, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Docker, Nginx, Linux, Bash, GitLab, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS" />
 </p>
 
 <p align="center"><sub>Front-end &amp; back-end — on track to finish in the next 1–2 months</sub></p>
