@@ -28,7 +28,7 @@ I study web development at **YouCode Safi, Morocco**, and I learn best by buildi
 ### Web Full Stack — Learning Now 🚀
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,react,nextjs,vite,webpack,redux,express,nestjs,php,laravel,mysql,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,docker,nginx,linux,bash,gitlab,pnpm,yarn,jest,vitest,cypress,netlify,aws&theme=dark&perline=12" alt="TypeScript, Bootstrap, Sass, React, Next.js, Vite, Webpack, Redux, Express, NestJS, PHP, Laravel, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Docker, Nginx, Linux, Bash, GitLab, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS" />
+  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,less,react,redux,nextjs,vue,nuxtjs,angular,vite,webpack,electron,express,nestjs,php,laravel,mysql,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,docker,nginx,githubactions,gitlab,linux,bash,pnpm,yarn,jest,vitest,cypress,netlify,aws,c,cpp,java,dotnet&theme=dark&perline=11" alt="TypeScript, Bootstrap, Sass, Less, React, Redux, Next.js, Vue.js, Nuxt, Angular, Vite, Webpack, Electron, Express, NestJS, PHP, Laravel, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Docker, Nginx, GitHub Actions, GitLab, Linux, Bash, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS, C, C++, Java, .NET" />
 </p>
 
 <p align="center"><sub>Front-end &amp; back-end — on track to finish in the next 1–2 months</sub></p>
