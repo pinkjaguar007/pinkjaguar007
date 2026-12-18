@@ -12,7 +12,8 @@ I build small, complete web apps with HTML, CSS and JavaScript — and I'm open 
 
 I study web development at **YouCode Safi, Morocco**, and I learn best by building real projects: a plant nursery inventory, a GitHub profile explorer, a football club manager and more. I care about clean layouts, clear code and apps that work on desktop and mobile.
 
-- Currently learning **Node.js, Express and SQL / databases**
+- Currently learning **full-stack web development** — front-end and back-end, finishing in the next 1–2 months
+- Next (second year): **AI development**
 - Open to a **junior fullstack JavaScript role or internship**
 - Based in **Safi, Morocco**
 
@@ -22,7 +23,23 @@ I study web development at **YouCode Safi, Morocco**, and I learn best by buildi
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,git,github,nodejs,npm,vscode,vercel,regex,md&theme=dark&perline=6" alt="HTML, CSS, JavaScript, Tailwind CSS, Git, GitHub, Node.js, npm, VS Code, Vercel, Regex, Markdown" />
 </p>
 
-<p align="center"><sub>Currently learning: Express · SQL &amp; databases</sub></p>
+<p align="center"><sub>Used in my projects</sub></p>
+
+### Web Full Stack — Learning Now 🚀
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,react,nextjs,vite,webpack,redux,express,nestjs,mysql,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,docker,nginx,linux,bash,gitlab,pnpm,yarn,jest,vitest,cypress,netlify,aws&theme=dark&perline=8" alt="TypeScript, Bootstrap, Sass, React, Next.js, Vite, Webpack, Redux, Express, NestJS, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Docker, Nginx, Linux, Bash, GitLab, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS" />
+</p>
+
+<p align="center"><sub>Front-end &amp; back-end — on track to finish in the next 1–2 months</sub></p>
+
+### Later — AI Development (Second Year) 🤖
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,opencv,anaconda,fastapi,flask,matlab&theme=dark&perline=9" alt="Python, TensorFlow, PyTorch, Scikit-learn, OpenCV, Anaconda, FastAPI, Flask, MATLAB" />
+</p>
+
+<p align="center"><sub>Will learn in second year, plus NumPy · Pandas · Jupyter · Hugging Face · LangChain · Streamlit</sub></p>
 
 ## Featured projects
 
