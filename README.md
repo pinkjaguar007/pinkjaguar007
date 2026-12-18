@@ -19,18 +19,26 @@ I study web development and I learn best by building real projects: a plant nurs
 ## Technologies That I Know 🧑🏼‍💻
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,git,github,nodejs,npm,vscode,vercel,regex,md&theme=dark&perline=6" alt="HTML, CSS, JavaScript, Tailwind CSS, Git, GitHub, Node.js, npm, VS Code, Vercel, Regex, Markdown" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,laravel,mysql,docker,git,github,nodejs,npm,vscode,vercel,regex,md&theme=dark&perline=8" alt="HTML, CSS, JavaScript, Tailwind CSS, PHP, Laravel, MySQL, Docker, Git, GitHub, Node.js, npm, VS Code, Vercel, Regex, Markdown" />
 </p>
 
-<p align="center"><sub>Used in my projects</sub></p>
+<p align="center"><sub>Core stack I'm comfortable with — plus SQL &amp; MariaDB</sub></p>
 
 ### Web Full Stack — Learning Now 🚀
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,less,react,redux,nextjs,vue,nuxtjs,angular,vite,webpack,electron,express,nestjs,php,laravel,mysql,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,docker,nginx,githubactions,gitlab,linux,bash,pnpm,yarn,jest,vitest,cypress,netlify,aws,c,cpp,java,dotnet&theme=dark&perline=11" alt="TypeScript, Bootstrap, Sass, Less, React, Redux, Next.js, Vue.js, Nuxt, Angular, Vite, Webpack, Electron, Express, NestJS, PHP, Laravel, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Docker, Nginx, GitHub Actions, GitLab, Linux, Bash, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS, C, C++, Java, .NET" />
+  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,less,react,redux,nextjs,vue,nuxtjs,angular,vite,webpack,electron,express,nestjs,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,nginx,githubactions,gitlab,linux,bash,pnpm,yarn,jest,vitest,cypress,netlify,aws,c,cpp,java,dotnet&theme=dark&perline=10" alt="TypeScript, Bootstrap, Sass, Less, React, Redux, Next.js, Vue.js, Nuxt, Angular, Vite, Webpack, Electron, Express, NestJS, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Nginx, GitHub Actions, GitLab, Linux, Bash, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS, C, C++, Java, .NET" />
 </p>
 
 <p align="center"><sub>Front-end &amp; back-end — on track to finish in the next 1–2 months</sub></p>
+
+### Quick Wins — 1 Week ⚡
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=jquery,alpinejs,htmx&theme=dark&perline=3" alt="jQuery, Alpine.js, HTMX" />
+</p>
+
+<p align="center"><sub>Plus REST APIs · JWT · Composer · Swagger · Apache · phpMyAdmin</sub></p>
 
 ### Later — AI Development (Second Year) 🤖
 
