@@ -19,15 +19,20 @@ I study web development and I learn best by building real projects: a plant nurs
 ## Technologies That I Know 🧑🏼‍💻
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,laravel,mysql,docker,git,github,nodejs,npm,vscode,vercel,regex,md&theme=dark&perline=8" alt="HTML, CSS, JavaScript, Tailwind CSS, PHP, Laravel, MySQL, Docker, Git, GitHub, Node.js, npm, VS Code, Vercel, Regex, Markdown" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,laravel,mysql,postgres,docker,git,github,nodejs,npm,vscode,vercel,regex,md,figma&theme=dark&perline=9" alt="HTML, CSS, JavaScript, Tailwind CSS, PHP, Laravel, MySQL, PostgreSQL, Docker, Git, GitHub, Node.js, npm, VS Code, Vercel, Regex, Markdown, Figma" />
 </p>
 
 <p align="center"><sub>Core stack I'm comfortable with — plus SQL &amp; MariaDB</sub></p>
 
+- **Back-end &amp; databases:** PHP 8, Laravel, MySQL, MariaDB, PostgreSQL, SQL, Docker
+- **Modeling &amp; design:** Merise, UML, Figma
+- **Front-end:** HTML, CSS, JavaScript, Tailwind CSS
+- **Tools:** Git, GitHub, Node.js, npm, VS Code, Vercel, Regex, Markdown
+
 ### Web Full Stack — Learning Now 🚀
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,less,react,redux,nextjs,vue,nuxtjs,angular,vite,webpack,electron,express,nestjs,postgres,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,nginx,githubactions,gitlab,linux,bash,pnpm,yarn,jest,vitest,cypress,netlify,aws,c,cpp,java,dotnet&theme=dark&perline=10" alt="TypeScript, Bootstrap, Sass, Less, React, Redux, Next.js, Vue.js, Nuxt, Angular, Vite, Webpack, Electron, Express, NestJS, PostgreSQL, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Nginx, GitHub Actions, GitLab, Linux, Bash, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS, C, C++, Java, .NET" />
+  <img src="https://skillicons.dev/icons?i=ts,bootstrap,sass,less,react,redux,nextjs,vue,nuxtjs,angular,vite,webpack,electron,express,nestjs,mongodb,sqlite,prisma,redis,graphql,supabase,firebase,postman,nginx,githubactions,gitlab,linux,bash,pnpm,yarn,jest,vitest,cypress,netlify,aws,c,cpp,java,dotnet&theme=dark&perline=10" alt="TypeScript, Bootstrap, Sass, Less, React, Redux, Next.js, Vue.js, Nuxt, Angular, Vite, Webpack, Electron, Express, NestJS, MongoDB, SQLite, Prisma, Redis, GraphQL, Supabase, Firebase, Postman, Nginx, GitHub Actions, GitLab, Linux, Bash, pnpm, Yarn, Jest, Vitest, Cypress, Netlify, AWS, C, C++, Java, .NET" />
 </p>
 
 <p align="center"><sub>Front-end &amp; back-end — on track to finish in the next 1–2 months</sub></p>
